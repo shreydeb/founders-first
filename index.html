@@ -83,7 +83,7 @@
   .nav a.cta:hover{ background: var(--rust); border-color: var(--rust); color: var(--paper); }
 
   /* ---------- hero ---------- */
-  .hero{ padding: 76px 0 40px; }
+  .hero{ padding: 38px 0 20px; }
   .eyebrow{
     font-family: 'IBM Plex Mono', monospace;
     font-size: 0.75rem;
@@ -111,7 +111,7 @@
 
   /* ---------- not-this section (signature) ---------- */
   .not-this{
-    padding: 54px 0 60px;
+    padding: 27px 0 30px;
     border-top: 1px solid var(--line);
     border-bottom: 1px solid var(--line);
     background: var(--paper-dim);
@@ -141,7 +141,7 @@
   }
 
   /* ---------- section rhythm ---------- */
-  section{ padding: 64px 0; }
+  section{ padding: 32px 0; }
   section.tight{ padding-top: 8px; }
 
   h2{
@@ -308,7 +308,7 @@
   .join{ background: var(--paper-dim); border-top: 1px solid var(--line); }
 
   footer{
-    padding: 40px 0 60px;
+    padding: 20px 0 30px;
     border-top: 1px solid var(--line);
   }
   footer .wordmark{ margin-bottom: 6px; }
@@ -329,6 +329,31 @@
   @media (prefers-reduced-motion: reduce){
     *{ transition: none !important; scroll-behavior: auto !important; }
   }
+
+  /* tighter spacing within sections */
+  h1{ margin-bottom: 16px; }
+  .eyebrow{ margin-bottom: 12px; }
+  .lede{ margin: 0; }
+  .not-this p{ margin: 0; }
+  .not-this .plain{ margin-top: 12px; }
+  h2{ margin-bottom: 6px; }
+  .section-intro{ margin-bottom: 18px; }
+  .offer{ padding: 16px 0; }
+  .structure-col{ padding: 16px 0; }
+  .structure-col h3{ margin-bottom: 6px; }
+  .structure-list li{ padding-top: 6px; padding-bottom: 6px; }
+  .who-card{ margin-top: 0; }
+  .email-line{ margin-top: 12px; }
+
+  /* equal spacing and one divider between sections */
+  section, section.hero, section.not-this{ padding: 32px 0; }
+  .not-this, .join{ border-bottom: 0; }
+  main section + section{ border-top: 1px solid var(--line); }
+  .offer:last-child{ padding-bottom: 0; border-bottom: 0; }
+  .structure-col:last-child{ padding-bottom: 0; border-bottom: 0; }
+  @media (min-width: 640px){ .structure-col{ padding-bottom: 0; } }
+  .book{ border-top: 0; }
+  footer{ padding: 32px 0; }
 </style>
 </head>
 <body>
@@ -349,7 +374,6 @@
   </section>
 
   <section class="not-this reveal">
-    <div class="label">Let's be upfront</div>
     <p>We are not a traditional incubator or accelerator.</p>
     <p class="plain">There's no cohort to keep pace with, no pitch to polish. Just a room where you can say the true thing: the doubt, or the question you haven't said out loud yet.</p>
     <p class="plain">Alongside that space, we bring hands-on, practical support to help you actually build the venture. That means planning and delivering on the goals and milestones that move the business forward, with people who've done the work before.</p>
